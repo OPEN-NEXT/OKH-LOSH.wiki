@@ -1,4 +1,7 @@
 # Basics
+
+[Source](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf)
+
 - **ontology** | the "grammar" ("formal description" = structure) of your knowledge base; the entirety of concepts described
   - consists of **classes**, **slots** and **facets**
 - **class** | "all wines are …"; set of **slots** that instances of this **class** share
@@ -14,4 +17,4 @@
   - also called "role restriction"
 - **instance** | the actual thing
   - EXAMPLE a specific glass of wine
-- **knowledge base** | the fancier word for graph-oriented database; "An ontology together with a set of individual instances of classes constitutes a knowledge base. In reality, there is a fine line where the ontology ends and the knowledge base begins." ([source](https://protege.stanford.edu/publications/ontology_development/ontology101.pdf))
+- **knowledge base** | the fancier word for graph-oriented database; "An ontology together with a set of individual instances of classes constitutes a knowledge base. In reality, there is a fine line where the ontology ends and the knowledge base begins."
